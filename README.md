@@ -114,4 +114,4 @@ All verification scripts are located in the `scripts/` folder and can be run aga
 
 ## Author
 
-Sourav Kumar - [GitHub](https://github.com/asyncsourav) - [LinkedIn](https://www.linkedin.com/in/asyncsourav)
+Sourav Kumar — Student
